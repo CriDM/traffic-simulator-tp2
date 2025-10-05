@@ -1,0 +1,47 @@
+# Compiled class files
+*.class
+
+# Java build directories
+/bin/
+/build/
+/out/
+/target/
+
+# IDE files
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+.vscode/
+
+# JARs and libs
+*.jar
+/lib/
+
+# macOS
+.DS_Store
+
+# logs
+*.log
+
+# temporary
+tmp/
+
+# resources
+/resources/**/*.class
+
+# Maven
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+
+# gradle
+.gradle
+
+# other
+coverage-reports/
+
