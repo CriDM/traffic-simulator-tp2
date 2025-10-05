@@ -1,5 +1,0 @@
-Initial commit: add source, resources, README, MIT license and .gitignore
-
-Repository: traffic-simulator-tp2
-Description: Event-driven traffic simulator in Java. GUI (Swing) and console (batch) modes, pluggable factories/builders, example JSON inputs for testing.
-
